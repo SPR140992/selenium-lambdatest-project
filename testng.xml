@@ -1,0 +1,26 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Parallel Suite" parallel="tests" thread-count="2">
+
+    <test name="Chrome Windows">
+        <parameter name="browser" value="Chrome"/>
+        <parameter name="version" value="latest"/>
+        <parameter name="platform" value="Windows 10"/>
+        <classes>
+            <class name="SimpleFormTest"/>
+            <class name="SliderTest"/>
+            <class name="InputFormTest"/>
+        </classes>
+    </test>
+
+    <test name="Safari Mac">
+        <parameter name="browser" value="Safari"/>
+        <parameter name="version" value="latest"/>
+        <parameter name="platform" value="macOS Catalina"/>
+        <classes>
+            <class name="SimpleFormTest"/>
+            <class name="SliderTest"/>
+            <class name="InputFormTest"/>
+        </classes>
+    </test>
+
+</suite>
